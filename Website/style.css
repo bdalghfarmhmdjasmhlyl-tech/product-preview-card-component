@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Young+Serif&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Young+Serif&display=swap');
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: antiquewhite;
+
+}
+
+
+
+
+
+
+.card{
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    width: 950px;
+    height: 600px;
+    border-radius: 20px;
+    border-radius: 20px;
+    overflow: hidden;
+
+    
+}
+
+
+.text{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    padding: 20px;
+    padding-left: 60px;
+    
+   
+}
+
+.text p{
+
+      font-family: "Figtree", sans-serif;
+
+}
+
+
+.image{
+    width: 900px;
+
+    
+}
+
+
+.image img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+   
+}
+
+
+.mine{
+    font-weight: 800;
+    font-size: 3em;
+   
+    
+}
+
+.a{
+    color: rgb(160, 160, 160);
+    font-size: 20px;
+    font-weight: 500;
+    padding-bottom:20px ;
+    padding-top: 20px;
+   
+   
+}
+
+
+.title{
+    padding-bottom: 30px;
+    padding-top: 30px;
+    color: rgba(165, 165, 165, 0.615);
+    font-weight: 500;
+     letter-spacing: 8px;
+     font-size: 25px;
+   
+}
+
+
+.new-price{
+    color: hsl(120, 28%, 53%);
+    font-weight: 700;
+    font-size: 50px;
+    padding-left: 15px;
+    
+}
+
+
+.old-price{
+
+    color: rgb(160, 159, 159);
+    font-size: 21px;
+    padding-left: 30px;
+   
+}
+
+
+.click{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    width: 400px;
+    height: 200px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+   
+    
+}
+
+
+.click button{
+    background-color: green;
+    padding: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 600px;
+    border-radius: 15px;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-weight: 700;
+    border: none;
+   
+}
+
+
+.click button:hover{
+    background: hsl(158, 42%, 18%);
+    
+}
+
+
+
+button::before{
+    content: "";
+    background-image: url(icon-cart.svg);
+    
+    margin-right: 10px;
+    width: 28px;
+    height: 28px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center; 
+    
+}
+
+
+
+
+
+
+
+
+
